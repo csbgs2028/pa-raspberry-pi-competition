@@ -1,0 +1,52 @@
+hello
+what you waintin for
+gng wait
+this is so funny without dialogue boxes
+no one knows whos talking except us
+encrpytion at its finest ig
+ok that one gave it away
+lemme download a sound module
+wait 1 sec lemme check the commands for whisper and what file type we need do what you want
+mp3 wav 
+can specify a language
+
+// python implentation
+import whisper
+ 
+model = whisper.load_model("turbo")
+result = model.transcribe("audio.mp3")
+print(result["text"])
+
+//
+
+import whisper
+ 
+# 1. Load the model checkpoint
+model = whisper.load_model("turbo")
+ 
+# 2. Load and preprocess raw waveform
+audio = whisper.load_audio("audio.mp3")
+audio = whisper.pad_or_trim(audio)
+mel = whisper.log_mel_spectrogram(audio, n_mels=model.dims.n_mels).to(model.device)
+ 
+# 3. Detect language
+_, probs = model.detect_language(mel)
+detected_language = max(probs, key=probs.get)
+print(f"Detected language: {detected_language}")
+ 
+# 4. Run decoding
+options = whisper.DecodingOptions()
+result = whisper.decode(model, mel, options)
+print(result.text)
+//
+lemme restart discord
+you there?
+alr
+
+
+question: do we wanna git the entire project?
+answer yes
+has been posted to git
+stop gng 3 people cant use ts at the same time
+not a missinput bruh
+

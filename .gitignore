@@ -1,0 +1,20 @@
+# Caches, app state, secrets, logs
+.cache/
+.config/
+.local/
+.opencode/
+.dbus/
+.Xauthority
+.xsession-errors*
+.bash_history
+.python_history
+.sudo_as_admin_successful
+*.pem
+*.key
+*.keyring
+
+# Python / build artifacts
+ai-model/.venv/
+__pycache__/
+*.pyc
+screen_app/a.out

@@ -1,0 +1,9 @@
+STT model
+directional sound program
+microphone 3 max
+
+
+
+display:
+	Gui 
+
